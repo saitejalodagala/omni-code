@@ -1,0 +1,140 @@
+﻿/* ==========================================================================
+   OmniCode Design Tokens & Theming System
+   Dark-First Modern Developer Aesthetics (GitHub x Notion x Cursor AI)
+   ========================================================================== */
+
+:root {
+  /* Color Palette - Core Surfaces */
+  --bg-app: #080b11;
+  --bg-header: rgba(13, 17, 26, 0.85);
+  --bg-sidebar: #0d111a;
+  --bg-panel: #111726;
+  --bg-panel-secondary: #161e30;
+  --bg-panel-hover: #1c263c;
+  --bg-panel-active: #23304b;
+  --bg-input: #0e1320;
+  --bg-code-editor: #090d15;
+  --bg-overlay: rgba(5, 8, 15, 0.75);
+
+  /* Color Palette - Accents & Status */
+  --accent-primary: #38bdf8;
+  --accent-primary-hover: #0ea5e9;
+  --accent-primary-subtle: rgba(56, 189, 248, 0.12);
+  --accent-primary-glow: rgba(56, 189, 248, 0.25);
+  
+  --accent-ai: #a855f7;
+  --accent-ai-hover: #9333ea;
+  --accent-ai-subtle: rgba(168, 85, 247, 0.12);
+  --accent-ai-glow: rgba(168, 85, 247, 0.25);
+
+  --color-success: #10b981;
+  --color-success-subtle: rgba(16, 185, 129, 0.15);
+  --color-warning: #f59e0b;
+  --color-warning-subtle: rgba(245, 158, 11, 0.15);
+  --color-danger: #f43f5e;
+  --color-danger-subtle: rgba(244, 63, 94, 0.15);
+  --color-info: #06b6d4;
+  --color-info-subtle: rgba(6, 182, 212, 0.15);
+
+  /* Git Specific Tokens */
+  --git-added: #22c55e;
+  --git-added-bg: rgba(34, 197, 94, 0.12);
+  --git-added-gutter: rgba(34, 197, 94, 0.25);
+  --git-deleted: #ef4444;
+  --git-deleted-bg: rgba(239, 68, 68, 0.12);
+  --git-deleted-gutter: rgba(239, 68, 68, 0.25);
+  --git-modified: #eab308;
+  --git-modified-bg: rgba(234, 179, 8, 0.12);
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-default: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --border-focus: var(--accent-primary);
+  --border-ai: var(--accent-ai);
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', Consolas, Monaco, monospace;
+
+  --text-main: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --text-faint: #475569;
+  --text-inverse: #0f172a;
+
+  /* Syntax Highlighting Tokens */
+  --syn-keyword: #f43f5e;
+  --syn-function: #38bdf8;
+  --syn-string: #34d399;
+  --syn-number: #fbbf24;
+  --syn-type: #c084fc;
+  --syn-comment: #64748b;
+  --syn-variable: #e2e8f0;
+  --syn-property: #7dd3fc;
+  --syn-operator: #cbd5e1;
+  --syn-tag: #f472b6;
+  --syn-boolean: #f97316;
+
+  /* Shadows & Elevation */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -2px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.6), 0 4px 6px -4px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.7), 0 8px 10px -6px rgba(0, 0, 0, 0.6);
+  --shadow-glow-cyan: 0 0 25px -5px rgba(56, 189, 248, 0.3);
+  --shadow-glow-purple: 0 0 25px -5px rgba(168, 85, 247, 0.3);
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-smooth: 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layout Heights and Widths */
+  --header-height: 52px;
+  --status-bar-height: 28px;
+  --sidebar-width: 280px;
+  --ai-panel-width: 390px;
+}
+
+/* Light Mode Overrides (Optional toggle support) */
+[data-theme="light"] {
+  --bg-app: #f8fafc;
+  --bg-header: rgba(255, 255, 255, 0.9);
+  --bg-sidebar: #f1f5f9;
+  --bg-panel: #ffffff;
+  --bg-panel-secondary: #f8fafc;
+  --bg-panel-hover: #e2e8f0;
+  --bg-panel-active: #cbd5e1;
+  --bg-input: #ffffff;
+  --bg-code-editor: #ffffff;
+  --bg-overlay: rgba(15, 23, 42, 0.4);
+
+  --text-main: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-faint: #94a3b8;
+  --text-inverse: #ffffff;
+
+  --border-subtle: rgba(0, 0, 0, 0.06);
+  --border-default: rgba(0, 0, 0, 0.12);
+  --border-strong: rgba(0, 0, 0, 0.2);
+
+  --syn-keyword: #d946ef;
+  --syn-function: #0284c7;
+  --syn-string: #059669;
+  --syn-number: #d97706;
+  --syn-type: #7c3aed;
+  --syn-comment: #94a3b8;
+  --syn-variable: #1e293b;
+  --syn-property: #0369a1;
+  --syn-operator: #475569;
+}
+
